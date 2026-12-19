@@ -1,0 +1,73 @@
+{
+  "vehicle": "Volkswagen Passat B6 (3C)",
+  "status": "source_inventory_not_verified_pinouts",
+  "sources": [
+    {
+      "title": "Volkswagen erWin — Passat (3C), Wiring Diagrams and Component Locations",
+      "url": "https://vw-us.erwin-store.com/erwin/showArticleProperties.do?articleId=150770",
+      "type": "official_catalog",
+      "notes": "OEM source; access may require subscription. Use exact VIN/model year."
+    },
+    {
+      "title": "Passat B6 wiring diagrams from November 2004",
+      "url": "https://fixmycarinfo.com/wp-content/uploads/2024/10/VW-Passat-B6-From-November-2004-%E2%80%93-Wiring-Diagrams.pdf",
+      "type": "wiring_diagrams",
+      "notes": "Collection of multiple current flow diagrams; editions differ by equipment/year."
+    },
+    {
+      "title": "Passat 2006 Electrical System SSP340",
+      "url": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_340_VW_The%20Passat_2006_Electricals.pdf",
+      "type": "system_overview",
+      "notes": "System overview and component identities; not full pinout."
+    },
+    {
+      "title": "Passat 2006 SSP339",
+      "url": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_339_VW_The_Passat_2006.pdf",
+      "type": "system_overview",
+      "notes": "Networking and module list; not full pinout."
+    },
+    {
+      "title": "Passat B6 2009 CAN connections",
+      "url": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf",
+      "type": "wiring_diagram",
+      "notes": "Selected CAN lines and power; not full pinout."
+    }
+  ],
+  "modules_to_index": [
+    "J104 ABS/ESP",
+    "J217 automatic transmission",
+    "J234 airbag",
+    "J255 climate",
+    "J285 instrument cluster",
+    "J345 trailer",
+    "J386 driver door",
+    "J387 passenger door",
+    "J388 rear left door",
+    "J389 rear right door",
+    "J393 comfort",
+    "J446 parking aid",
+    "J500 steering assist",
+    "J519 onboard supply",
+    "J527 steering column",
+    "J533 gateway",
+    "J540 EPB",
+    "J623 engine",
+    "J764 steering column lock",
+    "J255 Climatronic",
+    "J364 auxiliary heater",
+    "J492 AWD",
+    "J745 headlight range",
+    "J136 seat memory",
+    "J412 radio/navigation",
+    "J525 sound amplifier",
+    "J706 seat occupancy"
+  ],
+  "requirements": [
+    "Part number and hardware revision",
+    "Model year, engine, equipment/PR codes",
+    "Original diagram page and edition",
+    "Physical connector view orientation and pin layout",
+    "Cross-check against primary diagram"
+  ],
+  "warning": "This source inventory does not imply full pinout coverage. Do not generate unknown assignments."
+}
