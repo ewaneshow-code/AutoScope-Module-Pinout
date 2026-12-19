@@ -1,0 +1,56 @@
+{
+  "vehicle": "Volkswagen Passat B6 (3C2/3C5)",
+  "module": "J104",
+  "status": "variants_under_research",
+  "connector": "T38",
+  "geometry_status": "connector face not yet independently transcribed",
+  "variants": [
+    {
+      "id": "b6_early",
+      "label": "Ранние схемы ABS/ESP, 2005–2006",
+      "date": "2005–2006",
+      "source": "https://portal-diagnostov.com/en/2021/01/24/6632915-vw-passat-2007-anti-lock-brake-system-abs-with-electronic-stabilisatio/",
+      "pinout_status": "incomplete",
+      "oem_part_numbers": []
+    },
+    {
+      "id": "b6_mid",
+      "label": "Схемы ABS/ESP, 2007 – апрель 2008",
+      "date": "2007–2008-04",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf",
+      "pinout_status": "incomplete",
+      "oem_part_numbers": []
+    },
+    {
+      "id": "b6_late",
+      "label": "ABS/ESP с мая 2008",
+      "date": "2008-05–2010",
+      "source": "https://charm.li/Volkswagen/2010/Passat%20Wagon%20%283C5%29%20L4-2.0L%20Turbo%20%28CBFA%29/Repair%20and%20Diagnosis/Diagrams/Electrical%20Diagrams/Antilock%20Brakes%20%2F%20Traction%20Control%20Systems/ABS%20w%2F%20%28ESP%29%20%2C%20from%20May%202008/Diagram%20150%2F3%20%28Tracks%2015-28%29/",
+      "pinout_status": "incomplete",
+      "oem_part_numbers": []
+    }
+  ],
+  "known_connections": [
+    {
+      "pin": 22,
+      "assignment": "Powertrain CAN High",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7"
+    },
+    {
+      "pin": 24,
+      "assignment": "Powertrain CAN Low",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7"
+    },
+    {
+      "pin": 17,
+      "assignment": "Connection to J540 T30/16",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7"
+    },
+    {
+      "pin": 19,
+      "assignment": "Connection to J540 T30/17",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7"
+    }
+  ],
+  "notes": "Variant grouping is by diagram applicability, NOT a verified list of all OEM part numbers or hydraulic ABS hardware variants. Do not copy assignments across variants without corroboration."
+}
