@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "scope": {
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "generation": "B6 (3C)",
+    "documentEdition": "09/2007"
+  },
+  "status": "partial_source_documented",
+  "warning": "Only wiring diagram contacts, not full pinouts. Physical cavity placement/connector face not verified. Do not treat visual as physical connector.",
+  "source": {
+    "title": "Passat Wiring Diagram No. 136 / 14",
+    "edition": "09/2007",
+    "url": "https://vwts.ru/forum/attachments/102828/#page=14",
+    "page": 14
+  },
+  "connections": [
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 15,
+      "assignment": "CAN комфорта High",
+      "color": "or/gn",
+      "to": "B397",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 5,
+      "assignment": "CAN комфорта Low",
+      "color": "or/br",
+      "to": "B406",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 8,
+      "assignment": "Связь с приборной панелью CAN Low",
+      "color": "br",
+      "to": "J285 T36/12",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 18,
+      "assignment": "Связь с приборной панелью CAN High",
+      "color": "ge",
+      "to": "J285 T36/13",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 13,
+      "assignment": "Связь с приборной панелью (назначение не обозначено)",
+      "color": "bl/ge",
+      "to": "J285 T36/15",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 9,
+      "assignment": "CAN диагностического разъёма Low",
+      "color": "or/br",
+      "to": "T16d/14",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J533",
+      "connector": "T20e",
+      "pin": 19,
+      "assignment": "CAN диагностического разъёма High",
+      "color": "or/sw",
+      "to": "T16d/6",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J285",
+      "connector": "T36",
+      "pin": 12,
+      "assignment": "Связь с Gateway CAN Low",
+      "color": "br",
+      "to": "J533 T20e/8",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J285",
+      "connector": "T36",
+      "pin": 13,
+      "assignment": "Связь с Gateway CAN High",
+      "color": "ge",
+      "to": "J533 T20e/18",
+      "verification": "source_documented"
+    },
+    {
+      "module": "J285",
+      "connector": "T36",
+      "pin": 15,
+      "assignment": "Связь с Gateway (назначение не обозначено)",
+      "color": "bl/ge",
+      "to": "J533 T20e/13",
+      "verification": "source_documented"
+    },
+    {
+      "module": "DLC",
+      "connector": "T16d",
+      "pin": 14,
+      "assignment": "CAN диагностики Low",
+      "color": "or/br",
+      "to": "J533 T20e/9",
+      "verification": "source_documented"
+    },
+    {
+      "module": "DLC",
+      "connector": "T16d",
+      "pin": 6,
+      "assignment": "CAN диагностики High",
+      "color": "or/sw",
+      "to": "J533 T20e/19",
+      "verification": "source_documented"
+    }
+  ]
+}
