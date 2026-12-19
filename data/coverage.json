@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "generated_from": "vag_catalog.json",
+  "description": "Coverage is not pinout completeness. Catalog entries are placeholders until verified source-backed records are added.",
+  "brands": [
+    {
+      "brand_id": "vw",
+      "brand": "Volkswagen",
+      "models": [
+        {
+          "model": "Polo",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Golf",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Jetta",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Passat",
+          "generations": [],
+          "status": "partial_data_for_B6_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Arteon",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Tiguan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Touareg",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Touran",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Sharan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "T-Roc",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "T-Cross",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "ID.3",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "ID.4",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "ID.5",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "ID.7",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Caddy",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "audi",
+      "brand": "Audi",
+      "models": [
+        {
+          "model": "A1",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A2",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A3",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A4",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A5",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A6",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A7",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "A8",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q2",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q3",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q4 e-tron",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q5",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q7",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Q8",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "TT",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "R8",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "e-tron",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "skoda",
+      "brand": "Škoda",
+      "models": [
+        {
+          "model": "Fabia",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Octavia",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Superb",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Rapid",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Scala",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Kamiq",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Karoq",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Kodiaq",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Yeti",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Enyaq",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Roomster",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "seat",
+      "brand": "SEAT",
+      "models": [
+        {
+          "model": "Ibiza",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Leon",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Toledo",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Altea",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Ateca",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Arona",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Tarraco",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Alhambra",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Exeo",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "cupra",
+      "brand": "Cupra",
+      "models": [
+        {
+          "model": "Formentor",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Leon",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Born",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Ateca",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Tavascan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Terramar",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "vwcv",
+      "brand": "Volkswagen Commercial Vehicles",
+      "models": [
+        {
+          "model": "Transporter",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Multivan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Caravelle",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "California",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Crafter",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Amarok",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Caddy",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "LT",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "porsche",
+      "brand": "Porsche",
+      "models": [
+        {
+          "model": "911",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Cayenne",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Macan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Panamera",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Taycan",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Boxster",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Cayman",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "bentley",
+      "brand": "Bentley",
+      "models": [
+        {
+          "model": "Continental GT",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Flying Spur",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Bentayga",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    },
+    {
+      "brand_id": "lamborghini",
+      "brand": "Lamborghini",
+      "models": [
+        {
+          "model": "Gallardo",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Huracán",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Urus",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Aventador",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        },
+        {
+          "model": "Revuelto",
+          "generations": [],
+          "status": "catalog_only",
+          "verified_complete_module_pinouts": 0
+        }
+      ]
+    }
+  ],
+  "verified_complete_module_pinouts": 0,
+  "partial_documented_connections": 39,
+  "partial_data_scope": "VW Passat B6 only; earlier collected connections require checking applicability by module part number."
+}
