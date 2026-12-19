@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "description": "VAG pinout records. Only source-backed connector/pin assignments may be published as verified.",
+  "required": [
+    "brand_id",
+    "model",
+    "generation",
+    "module",
+    "part_number",
+    "hardware_revision",
+    "connector",
+    "pin",
+    "function",
+    "source"
+  ],
+  "record_example": {
+    "brand_id": "vw",
+    "model": "Passat",
+    "generation": "B6",
+    "model_year": null,
+    "engine_code": null,
+    "module": "J104",
+    "part_number": null,
+    "hardware_revision": null,
+    "connector": "T38",
+    "pin": null,
+    "function": null,
+    "wire_color": null,
+    "source": {
+      "title": null,
+      "url": null,
+      "page": null,
+      "document_revision": null
+    },
+    "verification": "unverified",
+    "notes": "Example schema only; no actual assignment."
+  },
+  "verification_states": [
+    "unverified",
+    "source_documented",
+    "cross_checked"
+  ],
+  "rules": [
+    "Do not infer connector pinouts from diagnostic addresses.",
+    "Part number and hardware revision must be recorded before a record is considered vehicle-specific.",
+    "Never publish SRS pyrotechnic circuit pinouts without exact source and variant; never suggest probing or powering squibs.",
+    "A documented wiring connection is not a full connector pinout.",
+    "Missing pin assignments must remain missing rather than synthesized.",
+    "Require explicit applicability (vehicle/platform/year/engine/PR-code) where source provides it."
+  ]
+}
