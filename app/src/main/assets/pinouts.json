@@ -1,0 +1,398 @@
+{
+  "title": "Passat B6 3C — выборочные подтверждённые соединения",
+  "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf",
+  "document": "Электросхема №195, выпуск 09.2009, для автомобилей с ноября 2007 года",
+  "scope": "Это только отдельные контакты CAN и связи ABS–EPB, не полные распиновки. Номера разъёмов и применимость проверять по VIN и номеру блока. Не использовать для работ с пиротехническими цепями.",
+  "pins": [
+    {
+      "module": "J519",
+      "name": "Бортовая сеть",
+      "connector": "T12m",
+      "pin": 8,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J519",
+      "name": "Бортовая сеть",
+      "connector": "T12m",
+      "pin": 7,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J255",
+      "name": "Climatronic",
+      "connector": "T20c",
+      "pin": 5,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J255",
+      "name": "Climatronic",
+      "connector": "T20c",
+      "pin": 6,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J301",
+      "name": "Climatic",
+      "connector": "T20b",
+      "pin": 8,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J301",
+      "name": "Climatic",
+      "connector": "T20b",
+      "pin": 7,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J393",
+      "name": "Комфорт",
+      "connector": "T18a",
+      "pin": 9,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J393",
+      "name": "Комфорт",
+      "connector": "T18a",
+      "pin": 10,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J345",
+      "name": "Прицеп",
+      "connector": "T12g",
+      "pin": 7,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J345",
+      "name": "Прицеп",
+      "connector": "T12g",
+      "pin": 8,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J527",
+      "name": "Рулевая колонка",
+      "connector": "T20d",
+      "pin": 4,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J527",
+      "name": "Рулевая колонка",
+      "connector": "T20d",
+      "pin": 3,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J605",
+      "name": "Багажник",
+      "connector": "T8e",
+      "pin": 3,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J605",
+      "name": "Багажник",
+      "connector": "T8e",
+      "pin": 7,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "2",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J386",
+      "name": "Дверь водителя",
+      "connector": "T20g",
+      "pin": 8,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J386",
+      "name": "Дверь водителя",
+      "connector": "T20g",
+      "pin": 9,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J387",
+      "name": "Дверь пассажира",
+      "connector": "T20h",
+      "pin": 8,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J387",
+      "name": "Дверь пассажира",
+      "connector": "T20h",
+      "pin": 9,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J136",
+      "name": "Память сиденья",
+      "connector": "T4br",
+      "pin": 3,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J136",
+      "name": "Память сиденья",
+      "connector": "T4br",
+      "pin": 4,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J608",
+      "name": "Спецоборудование",
+      "connector": "T88",
+      "pin": 47,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J608",
+      "name": "Спецоборудование",
+      "connector": "T88",
+      "pin": 48,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "3",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 15,
+      "function": "CAN-комфорт High",
+      "color": "or/gn",
+      "sourcePage": "4",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 5,
+      "function": "CAN-комфорт Low",
+      "color": "or/br",
+      "sourcePage": "4",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 1,
+      "function": "Питание через SB15/SB24 (вариант Low/High)",
+      "color": "ro/ws",
+      "sourcePage": "4",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 16,
+      "function": "CAN-привод High",
+      "color": "or/sw",
+      "sourcePage": "5",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 6,
+      "function": "CAN-привод Low",
+      "color": "or/br",
+      "sourcePage": "5",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 20,
+      "function": "CAN-Infotainment High",
+      "color": "or/li",
+      "sourcePage": "5",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J533",
+      "name": "CAN Gateway",
+      "connector": "T20e",
+      "pin": 14,
+      "function": "Питание от SC7",
+      "color": "sw/li",
+      "sourcePage": "5",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J104",
+      "name": "ABS / ESP",
+      "connector": "T38",
+      "pin": 22,
+      "function": "CAN-привод High",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J104",
+      "name": "ABS / ESP",
+      "connector": "T38",
+      "pin": 24,
+      "function": "CAN-привод Low",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J104",
+      "name": "ABS / ESP",
+      "connector": "T38",
+      "pin": 17,
+      "function": "Связь с J540 T30/16",
+      "color": "gn/ge",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J104",
+      "name": "ABS / ESP",
+      "connector": "T38",
+      "pin": 19,
+      "function": "Связь с J540 T30/17",
+      "color": "ws/ge",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J540",
+      "name": "Электрический ручник",
+      "connector": "T30",
+      "pin": 16,
+      "function": "Связь с J104 T38/17",
+      "color": "gn/ge",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J540",
+      "name": "Электрический ручник",
+      "connector": "T30",
+      "pin": 17,
+      "function": "Связь с J104 T38/19",
+      "color": "ws/ge",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J492",
+      "name": "Полный привод",
+      "connector": "T8z",
+      "pin": 8,
+      "function": "CAN-привод High",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J492",
+      "name": "Полный привод",
+      "connector": "T8z",
+      "pin": 7,
+      "function": "CAN-привод Low",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J745",
+      "name": "Корректор фар",
+      "connector": "T26",
+      "pin": 2,
+      "function": "CAN-привод High",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    },
+    {
+      "module": "J745",
+      "name": "Корректор фар",
+      "connector": "T26",
+      "pin": 3,
+      "function": "CAN-привод Low",
+      "color": "",
+      "sourcePage": "7",
+      "status": "documented_connection"
+    }
+  ]
+}
