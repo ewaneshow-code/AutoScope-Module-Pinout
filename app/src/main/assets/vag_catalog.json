@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "scope": "VAG",
+  "brands": [
+    {
+      "id": "vw",
+      "name": "Volkswagen",
+      "models": [
+        "Polo",
+        "Golf",
+        "Jetta",
+        "Passat",
+        "Arteon",
+        "Tiguan",
+        "Touareg",
+        "Touran",
+        "Sharan",
+        "T-Roc",
+        "T-Cross",
+        "ID.3",
+        "ID.4",
+        "ID.5",
+        "ID.7",
+        "Caddy"
+      ]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "models": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "Q2",
+        "Q3",
+        "Q4 e-tron",
+        "Q5",
+        "Q7",
+        "Q8",
+        "TT",
+        "R8",
+        "e-tron"
+      ]
+    },
+    {
+      "id": "skoda",
+      "name": "Škoda",
+      "models": [
+        "Fabia",
+        "Octavia",
+        "Superb",
+        "Rapid",
+        "Scala",
+        "Kamiq",
+        "Karoq",
+        "Kodiaq",
+        "Yeti",
+        "Enyaq",
+        "Roomster"
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "SEAT",
+      "models": [
+        "Ibiza",
+        "Leon",
+        "Toledo",
+        "Altea",
+        "Ateca",
+        "Arona",
+        "Tarraco",
+        "Alhambra",
+        "Exeo"
+      ]
+    },
+    {
+      "id": "cupra",
+      "name": "Cupra",
+      "models": [
+        "Formentor",
+        "Leon",
+        "Born",
+        "Ateca",
+        "Tavascan",
+        "Terramar"
+      ]
+    },
+    {
+      "id": "vwcv",
+      "name": "Volkswagen Commercial Vehicles",
+      "models": [
+        "Transporter",
+        "Multivan",
+        "Caravelle",
+        "California",
+        "Crafter",
+        "Amarok",
+        "Caddy",
+        "LT"
+      ]
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "models": [
+        "911",
+        "Cayenne",
+        "Macan",
+        "Panamera",
+        "Taycan",
+        "Boxster",
+        "Cayman"
+      ]
+    },
+    {
+      "id": "bentley",
+      "name": "Bentley",
+      "models": [
+        "Continental GT",
+        "Flying Spur",
+        "Bentayga"
+      ]
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "models": [
+        "Gallardo",
+        "Huracán",
+        "Urus",
+        "Aventador",
+        "Revuelto"
+      ]
+    }
+  ],
+  "moduleCategories": [
+    {
+      "id": "01",
+      "name": "ЭБУ двигателя"
+    },
+    {
+      "id": "02",
+      "name": "АКПП / DSG"
+    },
+    {
+      "id": "03",
+      "name": "ABS / ESP"
+    },
+    {
+      "id": "08",
+      "name": "Климат-контроль"
+    },
+    {
+      "id": "09",
+      "name": "Бортовая сеть"
+    },
+    {
+      "id": "15",
+      "name": "Airbag / SRS"
+    },
+    {
+      "id": "16",
+      "name": "Рулевая колонка"
+    },
+    {
+      "id": "17",
+      "name": "Приборная панель"
+    },
+    {
+      "id": "19",
+      "name": "CAN Gateway"
+    },
+    {
+      "id": "44",
+      "name": "ЭУР"
+    },
+    {
+      "id": "46",
+      "name": "Комфорт"
+    },
+    {
+      "id": "53",
+      "name": "EPB"
+    },
+    {
+      "id": "55",
+      "name": "Корректор фар"
+    }
+  ],
+  "coverage": {
+    "verifiedModels": [
+      "vw:Passat:B6"
+    ],
+    "note": "Model names are navigation placeholders. They do not imply verified pinouts. Passat B6 has only partial documented connections."
+  }
+}
