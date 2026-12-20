@@ -12,7 +12,7 @@ const DATA={"catalog":{"version":1,"scope":"VAG","brands":[{"id":"vw","name":"Vo
 const byId=id=>document.getElementById(id);
 let brand='vw',model='Passat',generation='B6',activePins=[];
 const labels={B6:'B6 (3C) · частичные соединения'};
-const moduleMap={'03':'J104','08':'J255','09':'J519','15':'J234','16':'J527','17':'J285','19':'J533','42':'J386','46':'J393','52':'J387','53':'J540','55':'J745','69':'J345'};
+const moduleMap={'03':'J104','08':'J255','09':'J519','15':'J234','16':'J527','17':'J285','19':'J533','22':'J492','42':'J386','46':'J393','52':'J387','53':'J540','55':'J745','69':'J345'};
 function option(value,text){const o=document.createElement('option');o.value=value;o.textContent=text;return o}
 function init(){const sel=byId('brand');for(const b of DATA.catalog.brands)sel.add(option(b.id,b.name));sel.value=brand;sel.addEventListener('change',()=>{brand=sel.value;populateModels()});byId('model').addEventListener('change',()=>{model=byId('model').value;populateGenerations()});byId('generation').addEventListener('change',()=>{generation=byId('generation').value;back();draw()});byId('q').addEventListener('input',draw);byId('back').addEventListener('click',back);populateModels()}
 function populateModels(){const b=DATA.catalog.brands.find(x=>x.id===brand);const sel=byId('model');sel.replaceChildren();for(const m of b.models)sel.add(option(m,m));model=b.models.includes('Passat')?'Passat':b.models[0];sel.value=model;populateGenerations()}
