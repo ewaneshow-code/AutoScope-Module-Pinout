@@ -1,9 +1,9 @@
-// Preliminary sourced candidate pins. NOT factory verified.
+// Source-specific preliminary wiring data; not a complete pinout or physical connector view.
 window.PASSAT_B6_ADDITIONAL={
   "scope": "VW Passat B6 3C",
   "status": "partial_secondary_source",
   "source": "https://forum.vwpassat.nl/index.php?/topic/43657-stroomloopschema-pinbezetting-gateway/=",
-  "sourceNote": "Community-reported gateway T20e pin assignment for 2006 Passat 3C5; verify with VIN-specific factory wiring before electrical work.",
+  "sourceNote": "Multiple source-specific partial variants; verify exact VIN, wiring edition and hardware revision before use.",
   "variants": [
     {
       "module": "J533",
@@ -89,6 +89,111 @@ window.PASSAT_B6_ADDITIONAL={
           "pin": 20,
           "assignment": "CAN infotainment High (B415)",
           "color": "or/vi"
+        }
+      ]
+    },
+    {
+      "module": "J519",
+      "connector": "T52c",
+      "variant": "Passat B6, wiring diagram No.40/4; partial CAN connections",
+      "source": "https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=803632#page=4",
+      "pins": [
+        {
+          "pin": 15,
+          "assignment": "CAN-комфорт High к J533 T20e/15",
+          "color": "or/gn"
+        },
+        {
+          "pin": 16,
+          "assignment": "CAN-комфорт Low к J533 T20e/5",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J519",
+      "connector": "T52a",
+      "variant": "Passat B6, wiring diagram No.1/7; lighting switch inputs",
+      "source": "https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=805480#page=7",
+      "pins": [
+        {
+          "pin": 17,
+          "assignment": "Выключатель заднего противотуманного света NSL",
+          "color": "sw/gr"
+        },
+        {
+          "pin": 18,
+          "assignment": "Дневной свет TFL",
+          "color": "sw"
+        },
+        {
+          "pin": 19,
+          "assignment": "Габариты 58",
+          "color": "gr/gn"
+        },
+        {
+          "pin": 20,
+          "assignment": "Автоматический свет AUTO",
+          "color": "vi"
+        },
+        {
+          "pin": 21,
+          "assignment": "Противотуманные фары NL",
+          "color": "ws/ge"
+        },
+        {
+          "pin": 22,
+          "assignment": "Головной свет 56",
+          "color": "ws/sw"
+        }
+      ]
+    },
+    {
+      "module": "J519",
+      "connector": "T52b",
+      "variant": "Passat B6, wiring diagram No.1/7; partial",
+      "source": "https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=805480#page=7",
+      "pins": [
+        {
+          "pin": 24,
+          "assignment": "Соединение с T6dh/2",
+          "color": "gn/sw"
+        }
+      ]
+    },
+    {
+      "module": "J386",
+      "connector": "T20g",
+      "variant": "Passat B6, door control unit, market and model-year dependent",
+      "source": "https://fixmycarinfo.com/wp-content/uploads/2024/10/VW-Passat-B6-From-November-2004-%E2%80%93-Wiring-Diagrams.pdf",
+      "pins": [
+        {
+          "pin": 8,
+          "assignment": "CAN-комфорт High",
+          "color": "or/gn"
+        },
+        {
+          "pin": 9,
+          "assignment": "CAN-комфорт Low",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J387",
+      "connector": "T20h",
+      "variant": "Passat B6, door control unit, market and model-year dependent",
+      "source": "https://fixmycarinfo.com/wp-content/uploads/2024/10/VW-Passat-B6-From-November-2004-%E2%80%93-Wiring-Diagrams.pdf",
+      "pins": [
+        {
+          "pin": 8,
+          "assignment": "CAN-комфорт High",
+          "color": "or/gn"
+        },
+        {
+          "pin": 9,
+          "assignment": "CAN-комфорт Low",
+          "color": "or/br"
         }
       ]
     }
