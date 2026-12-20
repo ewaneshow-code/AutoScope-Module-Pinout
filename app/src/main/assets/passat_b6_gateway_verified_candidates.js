@@ -1,4 +1,4 @@
-// Source-specific preliminary wiring data; not a complete pinout or physical connector view.
+// Source-specific partial wiring; not a complete pinout or verified connector geometry.
 window.PASSAT_B6_ADDITIONAL={
   "scope": "VW Passat B6 3C",
   "status": "partial_secondary_source",
@@ -193,6 +193,124 @@ window.PASSAT_B6_ADDITIONAL={
         {
           "pin": 9,
           "assignment": "CAN-комфорт Low",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J104",
+      "connector": "T38",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 22,
+          "assignment": "CAN силового агрегата High",
+          "color": "or/sw"
+        },
+        {
+          "pin": 24,
+          "assignment": "CAN силового агрегата Low",
+          "color": "or/br"
+        },
+        {
+          "pin": 17,
+          "assignment": "Сигнальная линия к J540 T30/16",
+          "color": "gn/ge"
+        },
+        {
+          "pin": 19,
+          "assignment": "Сигнальная линия к J540 T30/17",
+          "color": "ws/ge"
+        }
+      ]
+    },
+    {
+      "module": "J540",
+      "connector": "T30",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 16,
+          "assignment": "Сигнальная линия от ABS J104 T38/17",
+          "color": "gn/ge"
+        },
+        {
+          "pin": 17,
+          "assignment": "Сигнальная линия от ABS J104 T38/19",
+          "color": "ws/ge"
+        }
+      ]
+    },
+    {
+      "module": "J745",
+      "connector": "T26",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 2,
+          "assignment": "CAN силового агрегата High",
+          "color": "or/sw"
+        },
+        {
+          "pin": 3,
+          "assignment": "CAN силового агрегата Low",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J492",
+      "connector": "T8z",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 8,
+          "assignment": "CAN силового агрегата High через T6/6",
+          "color": "or/sw"
+        },
+        {
+          "pin": 7,
+          "assignment": "CAN силового агрегата Low через T6/5",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J234",
+      "connector": "T100",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 99,
+          "assignment": "CAN силового агрегата High (12-канальный вариант)",
+          "color": "or/sw"
+        },
+        {
+          "pin": 100,
+          "assignment": "CAN силового агрегата Low (12-канальный вариант)",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J234",
+      "connector": "T100a",
+      "variant": "Passat B6 wiring diagram 195/7, 09.2008; variant applicability per diagram",
+      "source": "https://i-wiki.tech/data/uploads/pdf/can-connect-passat-b6-2009.pdf#page=7",
+      "pins": [
+        {
+          "pin": 99,
+          "assignment": "CAN силового агрегата High (16-канальный вариант)",
+          "color": "or/sw"
+        },
+        {
+          "pin": 100,
+          "assignment": "CAN силового агрегата Low (16-канальный вариант)",
           "color": "or/br"
         }
       ]
