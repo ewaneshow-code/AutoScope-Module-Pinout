@@ -345,6 +345,39 @@ window.PASSAT_B6_ADDITIONAL={
           "color": "or/br"
         }
       ]
+    },
+    {
+      "module": "J255",
+      "connector": "T20c",
+      "variant": "Passat B6 Climatronic, Current Flow Diagram 1/1, edition 05.2008; option-dependent",
+      "source": "https://fixmycarinfo.com/wp-content/uploads/2024/10/VW-Passat-B6-From-November-2004-%E2%80%93-Wiring-Diagrams.pdf",
+      "pins": [
+        {
+          "pin": 5,
+          "assignment": "CAN комфорт High",
+          "color": "or/gn"
+        },
+        {
+          "pin": 6,
+          "assignment": "CAN комфорт Low",
+          "color": "or/br"
+        },
+        {
+          "pin": 16,
+          "assignment": "Питание через предохранитель SD15",
+          "color": "ro/ge"
+        },
+        {
+          "pin": 19,
+          "assignment": "Масса",
+          "color": "br"
+        },
+        {
+          "pin": 20,
+          "assignment": "Питание через предохранитель SC27",
+          "color": "sw/ro"
+        }
+      ]
     }
   ]
 };
