@@ -1,4 +1,4 @@
-// Source-specific partial wiring; not a complete pinout or verified connector geometry.
+// Source-specific partial wiring; not complete pinouts or physical connector geometry.
 window.PASSAT_B6_ADDITIONAL={
   "scope": "VW Passat B6 3C",
   "status": "partial_secondary_source",
@@ -311,6 +311,37 @@ window.PASSAT_B6_ADDITIONAL={
         {
           "pin": 100,
           "assignment": "CAN силового агрегата Low (16-канальный вариант)",
+          "color": "or/br"
+        }
+      ]
+    },
+    {
+      "module": "J540",
+      "connector": "T30",
+      "variant": "Passat B6, instrument cluster wiring diagram 2/11, edition 07.2008",
+      "source": "https://www.scribd.com/document/782483502/Vw-Passat-b6-Wiring-Diagrams-Eng",
+      "pins": [
+        {
+          "pin": 2,
+          "assignment": "Сигнал предупреждения электрического стояночного тормоза к комбинации приборов J285 (K214)",
+          "color": "ws"
+        }
+      ]
+    },
+    {
+      "module": "J608",
+      "connector": "T88",
+      "variant": "Passat B6 special-purpose vehicle option, diagram 48/3 edition 12.2006; optional equipment only",
+      "source": "https://charm.li/Volkswagen/2008/Passat%20Wagon%20%283C5%29%20L4-2.0L%20Turbo%20%28BPY%29/Repair%20and%20Diagnosis/Diagrams/Electrical%20Diagrams/Police%20%2F%20Special%20Vehicle%20Options/Disabled%20Persons%2C%20w%2F%20Special%20Purpose%20Vehicle%20Control%20Module%2C%20from%20May%202005/Diagram%2048%2F3%20%28Tracks%2015-28%29/",
+      "pins": [
+        {
+          "pin": 47,
+          "assignment": "CAN-комфорт High (B397)",
+          "color": "or/gn"
+        },
+        {
+          "pin": 48,
+          "assignment": "CAN-комфорт Low (B406)",
           "color": "or/br"
         }
       ]
